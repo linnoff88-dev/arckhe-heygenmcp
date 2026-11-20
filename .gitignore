@@ -1,0 +1,17 @@
+# Segredos e IDs privados NUNCA entram aqui — eles vivem em ~/.config/heygen/, fora
+# deste repo de propósito. Estas linhas são só a última barreira caso um arquivo desses
+# seja copiado pra cá por acidente.
+.env
+.env.*
+!.env.example
+looks.json
+*.key
+
+# Camadas pessoais (skills que descrevem os looks/personagens de alguém) moram em outro
+# repo, privado. Este aqui é só o operacional genérico. A linha abaixo é rede de segurança
+# caso uma skill pessoal seja criada dentro desta árvore por engano.
+skills/avatar-*/
+
+node_modules/
+output/
+*.mp4
