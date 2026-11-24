@@ -1,4 +1,4 @@
-﻿# heygenmcp
+# heygenmcp
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -26,7 +26,7 @@ Requer **Node 18+** (fetch/FormData/Blob nativos â€” zero `npm install`).
 As skills precisam estar visÃ­veis em `~/.claude/skills/`. Symlink, assim editar aqui jÃ¡ vale na hora:
 
 ```bash
-git clone git@github.com:inematds/heygenmcp.git ~/projetos/heygenmcp
+git clone git@github.com:linnoff88-dev/heygenmcp.git ~/projetos/heygenmcp
 cd ~/projetos/heygenmcp
 for s in heygen-cli heygen-mcp; do
   ln -s "$PWD/skills/$s" ~/.claude/skills/$s
