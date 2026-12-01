@@ -1,4 +1,4 @@
-[![arckhe-heygenmcp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-heygenmcp/)
+[![arckhe-heygenmcp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-heygenmcp/guia/index.html)
 
 # heygenmcp
 
