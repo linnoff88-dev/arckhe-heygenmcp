@@ -39,10 +39,10 @@ node skills/heygen-cli/scripts/heygen.mjs --text "teste" --dry-run
 
 Nada de segredo mora aqui. O código só conhece **slugs** (`escritorio`, `estudio`); os identificadores reais vivem em dois arquivos locais que nenhum repo alcança:
 
-**1. `~/.config/heygen/.env`** — copie do [`.env.example`](.env.example) e preencha:
+**1. `~/.config/heygen/.env`** — copie do [`https://linnoff88-dev.github.io/arckhe-heygenmcp/`](https://linnoff88-dev.github.io/arckhe-heygenmcp/) e preencha:
 
 ```bash
-cp .env.example ~/.config/heygen/.env && chmod 600 ~/.config/heygen/.env
+cp https://linnoff88-dev.github.io/arckhe-heygenmcp/ ~/.config/heygen/.env && chmod 600 ~/.config/heygen/.env
 ```
 
 Só `HEYGEN_API_KEY` é obrigatória. `HEYGEN_AVATAR_ID`/`HEYGEN_VOICE_ID` são o default de quem não usa looks; `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID` ligam a entrega no bot — sem eles o vídeo só é salvo local.
