@@ -39,7 +39,7 @@ node skills/heygen-cli/scripts/heygen.mjs --text "teste" --dry-run
 
 Nada de segredo mora aqui. O código só conhece **slugs** (`escritorio`, `estudio`); os identificadores reais vivem em dois arquivos locais que nenhum repo alcança:
 
-**1. `~/.config/heygen/.env`** — copie do [`https://linnoff88-dev.github.io/arckhe-heygenmcp/`](https://linnoff88-dev.github.io/arckhe-heygenmcp/) e preencha:
+**1. `~/.config/heygen/.env`** — copie do [`https://linnoff88-dev.github.io/arckhe-heygenmcp/](https://linnoff88-dev.github.io/arckhe-heygenmcp/) e preencha:
 
 ```bash
 cp https://linnoff88-dev.github.io/arckhe-heygenmcp/ ~/.config/heygen/.env && chmod 600 ~/.config/heygen/.env
